@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MindCare Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="chat-panel" aria-label="Mental health support chat">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Support chatbot</p>
+            <h1>MindCare Chat</h1>
+          </div>
+          <div class="status-pill" id="status-pill">Checking</div>
+        </header>
+
+        <div class="notice">
+          This is supportive conversation, not medical care. In immediate danger, contact local emergency services.
+        </div>
+
+        <div class="messages" id="messages" aria-live="polite">
+          <article class="message bot">
+            <div class="bubble">Hi, I am here with you. What would you like to talk about today?</div>
+          </article>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="message-input">Message</label>
+          <textarea id="message-input" rows="2" maxlength="700" placeholder="Type what you are feeling..." required></textarea>
+          <button type="submit" id="send-button">Send</button>
+        </form>
+      </section>
+
+      <aside class="side-panel" aria-label="Support resources">
+        <h2>Quick Grounding</h2>
+        <button class="tool-button" data-prompt="I feel anxious and need grounding.">Ground me</button>
+        <button class="tool-button" data-prompt="I feel overwhelmed. Help me choose one next step.">One next step</button>
+        <button class="tool-button" data-prompt="I feel lonely and need someone to listen.">Feeling lonely</button>
+
+        <div class="resource-box" id="resource-box" hidden>
+          <h2>Crisis Support</h2>
+          <ul id="resource-list"></ul>
+        </div>
+      </aside>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>

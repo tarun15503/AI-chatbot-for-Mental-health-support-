@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: mindcare-chatbot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: USE_HF_MODEL
+        value: false
+      - key: MODEL_DIR
+        value: models/mental_health_chatbot
