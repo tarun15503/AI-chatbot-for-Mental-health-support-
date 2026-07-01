@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Chatbot for Mental Health Support
 
 A complete Flask + Hugging Face starter project for a supportive mental-health chatbot. It includes a safety-first API, empathetic scripted dialogue, optional DialoGPT fine-tuning, a responsive frontend, and JSONL session logging.
@@ -159,3 +160,6 @@ Logged fields include timestamp, session id, message, reply, risk level, flags, 
 - Offensive or abusive messages are blocked with a respectful redirection.
 - The generative model is never treated as a clinical authority.
 - Avoid storing personally identifying information in production logs.
+=======
+# AI-chatbot-for-Mental-health-support-
+>>>>>>> 07eee419312429a85b08e04ab4aae0229fcf3e98
